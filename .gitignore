@@ -1,0 +1,34 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# config
+.python-version
+*.mp4
+source/
+pyproject.toml
+uv.lock
+# 忽略所有 PyTorch 模型权重
+*.pt
+*.pth
+
+# 忽略 OpenVINO 导出的模型文件夹
+*_openvino_model/
+
+# 忽略虚拟环境 (uv 创建的)
+.venv/
+.python-version
+
+# 忽略缓存
+__pycache__/
+.ipynb_checkpoints/
+
+# 忽略 YOLO 训练结果
+runs/
